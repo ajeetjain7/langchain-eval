@@ -1,0 +1,22 @@
+[project]
+name = "langchain-eval"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ajeetjain7", email = "ajjain688@gmail.com" }
+]
+requires-python = ">=3.11,<4.0"
+dependencies = [
+    "deepeval>=4.3.7",
+    "langchain>=1.7.0",
+    "langchain-google-genai>=4.6.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+langchain-eval = "langchain_eval:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
